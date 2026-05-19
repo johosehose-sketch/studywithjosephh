@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="ru" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study with Joseph - Поступление за рубеж</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#d8e3fa",
+                        "outline-variant": "#c6c6cf",
+                        "surface-dim": "#cfdaf1",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#b9c5f1",
+                        "secondary-fixed": "#ffdad7",
+                        "primary-fixed-dim": "#b9c5f1",
+                        "on-secondary": "#ffffff",
+                        "primary": "#000317",
+                        "on-secondary-fixed-variant": "#930014",
+                        "on-primary-fixed": "#0c193c",
+                        "on-background": "#111c2c",
+                        "outline": "#76767f",
+                        "on-surface": "#111c2c",
+                        "surface-container": "#e7eeff",
+                        "secondary": "#bb001c",
+                        "on-tertiary-fixed-variant": "#44474a",
+                        "on-tertiary-container": "#838689",
+                        "background": "#f9f9ff",
+                        "surface-container-high": "#dee8ff",
+                        "surface-variant": "#d8e3fa",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e0e3e6",
+                        "primary-container": "#0f1c3f",
+                        "secondary-container": "#e41f2d",
+                        "surface-tint": "#515d84",
+                        "inverse-surface": "#263142",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-fixed": "#191c1e",
+                        "on-primary-fixed-variant": "#3a456a",
+                        "tertiary": "#020406",
+                        "tertiary-fixed-dim": "#c4c7ca",
+                        "secondary-fixed-dim": "#ffb3ae",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#45464e",
+                        "surface-container-low": "#f0f3ff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary-container": "#7984ad",
+                        "tertiary-container": "#1b1e20",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#410004",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#ebf1ff",
+                        "on-secondary-container": "#fffbff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    },
+                    "animation": {
+                        'pop-out': 'pop-out 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+                        'slide-down-fade': 'slide-down-fade 0.6s ease-out forwards',
+                        'logo-bounce': 'logo-bounce 0.4s ease-in-out infinite alternate',
+                    },
+                    "keyframes": {
+                        'pop-out': {
+                            '0%': { transform: 'translateY(100px) scale(0.9)', opacity: '0' },
+                            '100%': { transform: 'translateY(0) scale(1)', opacity: '1' },
+                        },
+                        'slide-down-fade': {
+                            '0%': { transform: 'translateY(-20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        'logo-bounce': {
+                            '0%': { transform: 'translateY(0)' },
+                            '100%': { transform: 'translateY(-3px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(15, 28, 63, 0.05);
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(90deg, #000317 0%, #0f1c3f 100%);
+        }
+        .logo-hover-effect:hover span {
+            display: inline-block;
+            animation: logo-bounce 0.4s ease-in-out infinite alternate;
+        }
+        .logo-hover-effect:hover {
+            background: linear-gradient(90deg, #bb001c 0%, #0f1c3f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 2px rgba(187, 0, 28, 0.3));
+            transition: all 0.3s ease;
+        }
+        html { scroll-behavior: smooth; }
+    
+        @keyframes bounce-subtle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .animate-bounce-subtle {
+            animation: bounce-subtle 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce-custom {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-bounce-custom {
+            animation: bounce-custom 2s infinite ease-in-out;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .animate-bounce-custom {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-primary-container text-primary dark:text-primary-fixed font-body-md text-body-md fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none flex justify-between items-center h-20 px-margin-desktop md:px-margin-desktop max-w-container-max mx-auto px-margin-mobile animate-slide-down-fade">
+<a class="logo-hover-effect font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim text-3xl font-black transition-all duration-300 group" href="#">
+<span class="">S</span><span class="">t</span><span class="">u</span><span class="">d</span><span class="">y</span> <span class="">w</span><span class="">i</span><span class="">t</span><span class="">h</span> <span class="text-secondary group-hover:text-inherit transition-colors">Joseph</span>
+</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-primary transition-colors duration-200 px-3 py-2 rounded-DEFAULT active:scale-95 transition-transform" href="#services">Услуги</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-primary transition-colors duration-200 px-3 py-2 rounded-DEFAULT active:scale-95 transition-transform" href="#process">Процесс</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-primary transition-colors duration-200 px-3 py-2 rounded-DEFAULT active:scale-95 transition-transform" href="#cases">Кейсы</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-primary transition-colors duration-200 px-3 py-2 rounded-DEFAULT active:scale-95 transition-transform" href="#faq">FAQ</a>
+</div>
+<a class="hidden md:inline-flex bg-secondary text-on-secondary font-label-md px-6 py-3 rounded-DEFAULT hover:opacity-90 transition-opacity items-center gap-2 shadow-sm" href="#consultation">
+            Консультация
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden pb-0 md:pb-0 pt-12 md:pt-20 bg-white">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-6 z-10 flex flex-col gap-6 pb-12 md:pb-24">
+<div class="flex gap-3 items-center mb-2">
+<img alt="USA Flag" class="w-8 h-8 rounded-full object-cover border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida/ADBb0ujc0T7uRW5nMtiWGsnqo8xnAx2bwQr2_pG4PGoCI8CH7_B8UgxNdYtgt3AHq61dsWdq8ajgnBhtB40wpE4o-s_BH5sI_aCKJ9kYyit5A5Sc5-GchYCyWFftxZNskgEVc256EC8Ml8ZUBgASJ6Sn0yAS4oYzScNtntzfhzrjZ27r0QNOgLeROJavqxsaGUi3DWJ2uv3WUKmGkfwJdmMb9hYs87UrdkevZE30VHYPqEphJthrIMlujLQR0A"/>
+<img alt="UK Flag" class="w-8 h-8 rounded-full object-cover border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida/ADBb0uhG_f8mDQCHLBKLtefaskEQNelqwErj39MLZt6WCFkjOlIuw03JHvtP161ii83hD7czIiaFW3XHLKsIMS2XAfMIHRDwLoaLQUGlxd9joVOKryKhNuLsKTqJzUyCt-KPDMx3wyTYhhvZ9HV_IKK8LsHSuYxoEeUfj3ubdD4ZeA6XWCAtyrBR7URqkTZhA1_utEYsIt0OLe318JjDy4ZyF4IRx9HQvgRij1D9URsH-0j_j7SDce4b_aAJtQ"/>
+<img alt="Korea Flag" class="w-8 h-8 rounded-full object-cover border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida/ADBb0ujW8M_DZMlaXbiycIolbqK3IH8mXImgm_KEWKwjckX2SNWR8vxk4oSzYyH53hSTLX30MLMa5owuV9clOjSI05kZFY9BCdXohoyyRNYk35ZNJrPZtl9r5AKBdJtCWk20aYDlp4E03pc0qPM3dReog-GotEjVAq1VcbBr8h0ga1Ag3WtNZuvFBdLxnObMHzIHgjS-ALuZISNqYp55Cz2ybD2DW_Lur8TEQqSwD3VDZvJq1GoG7sq69YbqEdA"/>
+<img alt="China Flag" class="w-8 h-8 rounded-full object-cover border border-outline-variant shadow-sm" src="https://lh3.googleusercontent.com/aida/ADBb0uhC8gz2mOeOW_QfymBfRZIvK1Z0puzUR7I_Rzgm913rlvoALFSF58KyFbsYsDOhn5N8oe3cCLTr1HiK4GwlvRTXYfJI7I6v5BXX8KVwz5HQMqLbQSuglPQ7nXCUxHTMBA9ngCfNYw9sdl_6KyLMxzizoYIPjw8QG8raTlrMvH-O3A3kAOjPc9Uq9UHcD_Hww8X74rF_XB2-awM2MnaBJfMUtg29QpB6tsH-kLNfSr3fl19TA0a9fkrohA"/>
+<span class="font-label-md text-on-surface-variant ml-2 bg-surface-container-highest px-3 py-1 rounded-full">Глобальные возможности</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary leading-tight">
+                        Ваш путь в лучшие <br/><span class="text-secondary">университеты мира</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Экспертное сопровождение на каждом этапе: от выбора программы до получения оффера. Поступайте уверенно и без забот!</p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<a class="bg-secondary text-on-secondary font-label-md text-label-md px-8 py-4 rounded-DEFAULT hover:bg-secondary-container hover:shadow-md transition-all text-center flex justify-center items-center gap-2 animate-bounce-custom" href="#consultation">
+                            Начать подготовку
+                            <span class="material-symbols-outlined text-[20px]">school</span>
+</a>
+<a class="border-2 border-primary text-primary font-label-md text-label-md px-8 py-4 rounded-DEFAULT hover:bg-surface-container-highest transition-all text-center" href="#services">
+                            Узнать больше
+                        </a>
+</div>
+</div>
+<div class="md:col-span-6 relative mt-12 md:mt-0 flex justify-center items-end">
+<img alt="Joseph, Lead Consultant" class="relative z-10 w-full max-w-[500px] h-auto object-contain object-bottom animate-pop-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDahVBBXjsrVQ_L6feR7uJMYLxkw5zl2kzyHSLffkyB6d8UwZMrea8ThBYt_qEouj_FLNIUl8yvfnLrvdag-mRg3bkHkfZowSpEEEflIv28SgJwRk5gSmqw9kXbwxqSSZGD18CpoDZmig0KR11Xf-ML3TbvZA1DonNyLVgirkyf05Bobd1kAT4kW8aTJntVpG_PHoi83NEqSAWtiw1TQ6SNo1By_ndVwgjm-_00EbWUy10bykusBhaddKA308nShEh-z1_1lvjc8gI"/>
+<!-- Floating Badge -->
+<div class="absolute bottom-12 left-0 md:-left-12 z-20 glass-card p-4 rounded-xl flex items-center gap-4 shadow-xl animate-bounce-subtle">
+<div class="bg-secondary/10 p-3 rounded-full text-secondary">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-primary m-0 leading-none">98%</p>
+<p class="font-label-md text-label-md text-on-surface-variant m-0">Успешных зачислений</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Document Content Section (Placeholder for injected content) -->
+<section class="py-24 bg-surface" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Обо мне </h2>
+<div class="w-16 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="prose prose-lg mx-auto text-on-surface-variant font-body-md">
+<!-- Content from Document 4 would be injected here logically, wrapping it in generic styling for presentation -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/20">
+<p class="mb-4">Я предоставляю комплексные услуги по поступлению в зарубежные вузы. Миссия - сделать образование мирового уровня доступным.</p>
+<ul class="list-disc pl-6 space-y-2 marker:text-secondary">
+<li class="">Индивидуальный подбор программ</li>
+<li class="">Подготовка документов и мотивационных писем</li>
+<li class="">Визовое сопровождение</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-surface-container-lowest text-on-primary dark:text-primary font-label-md text-label-md w-full py-12 flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max mx-auto gap-8 md:gap-0 border-t border-primary-container">
+<div class="font-headline-md text-headline-md font-bold text-on-primary dark:text-primary text-3xl font-black">Study with <span class="text-secondary-container dark:text-secondary">Joseph</span></div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-primary-container dark:text-on-surface-variant hover:text-secondary-fixed-dim dark:hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-on-primary-container dark:text-on-surface-variant hover:text-secondary-fixed-dim dark:hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-on-primary-container dark:text-on-surface-variant hover:text-secondary-fixed-dim dark:hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Contact Us</a>
+<a class="text-on-primary-container dark:text-on-surface-variant hover:text-secondary-fixed-dim dark:hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Global Offices</a>
+</div>
+<div class="text-on-primary-container dark:text-on-surface-variant opacity-80 text-center md:text-right">
+            © 2024 Study with Joseph. Global Academic Excellence.
+        </div>
+</footer>
+</body></html>
